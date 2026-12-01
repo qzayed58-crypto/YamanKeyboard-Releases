@@ -26,9 +26,9 @@
       "manifest_sha256": "c970f6d44a9a5892cddc961dd9c5ae7a0a8d8d83f097b20519255c6089010fff"
     },
     "spanish": {
-      "archive_bytes": 969762,
-      "archive_sha256": "42efecf6cacd8d63109178db57fc536aa7e4cc42c2be1dbc121e27e3907286dd",
-      "manifest_sha256": "f8fc8c04d0aa6eaf42f916d9b8c5adbf70e0bbf1184a2d2b6ae2f13f3bac3754"
+      "archive_bytes": 970139,
+      "archive_sha256": "dccfee397d56329d898fd5985dcc71916e8e108d96c4e424db5b79cc23ba7293",
+      "manifest_sha256": "4acb371746ba07ee0df4d8b449f085247aa97b72d767766e8eb5baa39ae3695e"
     },
     "turkish": {
       "archive_bytes": 1611465,
