@@ -1,9 +1,34 @@
 {
   "packs": {
+    "chinese": {
+      "archive_bytes": 2063204,
+      "archive_sha256": "e5f15209c151670e91e8f9ef6d2b3e02d02af4126c53c318daff8d23d666b1ec",
+      "manifest_sha256": "2ce71bf786869403c2edd76db293e71e75c2e45976f9e8462122106ebb33efc3"
+    },
+    "french": {
+      "archive_bytes": 685490,
+      "archive_sha256": "ef7768d5d45d853f336a41bf2369f74321316111180c0343dd0ee9f454b93963",
+      "manifest_sha256": "421550a8e4b47d40b635447abbcc3c2a6f8257fc062dbeef5f07f99263c20f05"
+    },
     "indonesian": {
       "archive_bytes": 509711,
       "archive_sha256": "76fba97d2505537acbd56d57db3a1faf53afc82fd1e0929de18f7b15abd8ab93",
       "manifest_sha256": "803bd1d38eb55622185e1ad571bc19dced4d47d43932e7e4c17e5b913643111b"
+    },
+    "japanese": {
+      "archive_bytes": 341751,
+      "archive_sha256": "1452c12fe4833b2032652fd0ae53f6ba587699396c40a9e942e0a9790ea68823",
+      "manifest_sha256": "d1e612f19569fcc23cf4f3da022cb020201e0eed34f1e1c17c2cb0573fcd1187"
+    },
+    "korean": {
+      "archive_bytes": 403408,
+      "archive_sha256": "7d86507c650f5035cfa2f65f7621353b72d6599eac0925f9f6c76345d4bcbfa7",
+      "manifest_sha256": "c970f6d44a9a5892cddc961dd9c5ae7a0a8d8d83f097b20519255c6089010fff"
+    },
+    "spanish": {
+      "archive_bytes": 969762,
+      "archive_sha256": "42efecf6cacd8d63109178db57fc536aa7e4cc42c2be1dbc121e27e3907286dd",
+      "manifest_sha256": "f8fc8c04d0aa6eaf42f916d9b8c5adbf70e0bbf1184a2d2b6ae2f13f3bac3754"
     },
     "turkish": {
       "archive_bytes": 1611465,
